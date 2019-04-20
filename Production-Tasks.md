@@ -10,7 +10,7 @@ Before we submit, finalize, or publicly post a new draft of a paper, the followi
 
 #### Deliverables
 * A pull request with a corrected and compiled paper tex file
-* A single pdf document that highlights (using Acrobat commenting tools) any changes that are substantive enough to require review by Ryan or others. (Post this as an attachment on the GitHub Issue.)
+* A single pdf document that highlights (using Acrobat commenting tools) any changes that are substantive enough to require review by Sam or others. (Post this as an attachment on the GitHub Issue.)
 
 ### Task [PROOF]: Proofread spelling, grammar, table references, math, etc.
 #### Goals
@@ -21,7 +21,7 @@ Before we submit, finalize, or publicly post a new draft of a paper, the followi
 * Variable names, notation, and other concepts are used consistently; the same notation is never used to refer to two different things
 
 #### Deliverables
-* If you notice a recurring issue, let PIs know immediately via comment thread, and provide examples in the thread. Ryan/others will weigh in with instructions to (i) address the issue throughout; (ii) ignore; (iii) do not change but flag all instances in the final deliverable. PIs will also instruct on whether the Draft Style Guide section of the RA manual should be updated to clarify the issue.
+* If you notice a recurring issue, let PIs know immediately via comment thread, and provide examples in the thread. Sam/others will weigh in with instructions to (i) address the issue throughout; (ii) ignore; (iii) do not change but flag all instances in the final deliverable. PIs will also instruct on whether the Draft Style Guide section of the RA manual should be updated to clarify the issue.
 * A single pdf document with all changes/comments clearly marked using Adobe Acrobat's commenting tools. Recurring issues are flagged individually only if requested by PIs per the preceding.
 * If there are **obvious** spelling/grammar errors, please go ahead and fix them directly on the tex file; don't include these obvious errors in the comment pdf file.
 * Once we have addressed recurrent errors, create a pull request with a corrected and compiled paper tex file.
