@@ -11,7 +11,7 @@ We use GitHub for task management. Any quick question that would take less than 
 
 #### Creating a task
 * Anyone can create a task
-* If Ryan/other more senior person asks you to do a task (via email or Slack or in a meeting), you are responsible for recording this in a GitHub Issue and assigning it to yourself. This should be your first step after the meeting so we don't lose track of tasks.
+* If you are asked to do a task (via email or Slack or in a meeting), you are responsible for recording this in a GitHub Issue and assigning it to yourself. This should be your first step after the meeting so we don't lose track of tasks.
 * The assignee should create a separate git branch for each task that involves code or output stored in the repository. The new branch should be called `issue###-brief_description`, where ### corresponds with the issue number. Make sure you do not push your changes to `master` before the task is completed.
   * Additional branches can be made off of the main `issue###-brief_description` branch as needed. These sub-issue branches should be merged into the main `issue###-brief_description` branch, not into the `master` branch.
 
