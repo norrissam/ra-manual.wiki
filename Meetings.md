@@ -1,0 +1,2 @@
+### Meetings
+At least 24 hours in advance of a group meeting, the lead RA should prepare a meeting notes post on Slack that is populated with an agenda and, if efficient, links to any files/results that will be discussed in the meeting. Following the meeting, the RA is in charge of: (1) adding a summary of meeting outcomes and decisions onto the meeting notes post on Slack; and (2) creating and assigning issues as necessary on Github.
