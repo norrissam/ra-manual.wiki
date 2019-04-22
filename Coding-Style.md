@@ -21,61 +21,23 @@ Do-files should be organized into blocks by the purpose of the code.
 
 If you include a comment as a header like this for one major block of code, you should include a similar header for every block of code at the same logical place in the hierarchy. This is a case where redundant comments are allowed. The comments are not there to provide information, but to make the code easy to scan.
 
-In the functional style in Stata, we enclose code within program... end blocks. The first program is always called “main,” and the .do file always ends with an “Execute” step.
+### Programs
 
-The functional style looks like this:
-
-```
-* PROGRAMS
-
-program main
-    prepare_data
-    run_regressions
-    output_tables
-end
-
-program prepare_data
-    X = format_x_vars
-    Y = format_y_vars
-    ...
-end
-
-program format_x_vars
-    ...
-end
-
-program format_y_vars
-    ...
-end
-
-program run_regressions
-    ...
-end
-
-program output_tables
-    ...
-end
-
-* EXECUTE
-main
-```
-
-The `main` command must come at the end of the script is because Stata (like Python) reads in programs in order of appearance.
-
-In this example, these “functions” are really just blocks of code: they do not accept any inputs and outputs. But within this structure it is easy to add “syntax” commands to individual programs to define inputs and use “return” calls to pass back outputs. Functions in Stata should follow all the usual rules discussed in the *Code and Data* manual for clear, logical abstraction. You should pay special attention to the input/output structure, making sure your functions increase rather than decrease the readability of code. (Because Stata’s way of passing inputs and outputs is so clunky, it is very easy to end up with lots of long argument lists and local variables that are actually harder to read than a simple linear version of the code.)
-
-In *Code and Data*, we discuss the principle that functions should be “shy.” Stata poses a special problem in this respect, because the data in memory is by definition a global variable. From the following code
+We encourage the use of helper programs. For example, instead of 
 
 ```
-use x y z using autodata.xls, clear
-prepare_data
-update_variables
-merge_new_data 
-regress productivity y_average z_average
+cap prog drop replaceDate
+prog def replaceDate
+	syntax varlist, datetype(string)
+	
+	foreach var of varlist `varlist' {
+		g junk = date(`var',"`datetype'")
+		drop `var'
+		rename junk `var'
+		format `var' %d
+	}
+end
 ```
-
-there is no way to tell what are the inputs and outputs to the `prepare_data`, `update_variables`, and `merge_new_data` functions and no way to tell where the `productivity`, `y_average`, and `z_average` variables came from. When possible, write functions that only operate on variables that are explicitly passed to the function and do not otherwise touch the data in memory; if a function creates new variable(s), the names of these variables can be specified as part of the function call. This should always be true of ado files; for programs only defined and used within a given .do file, it’s a matter of judgment.
-
 
 ### Merging
 
