@@ -28,17 +28,16 @@ We encourage the use of helper programs. For example, suppose that you were conv
 ```
 local datelist "date1 date2 date3"
 foreach d of local datelist {
-  g junk = date(`var',"`datetype'")
-  drop `var'
-  rename junk `var'
-  format `var' %d
+  g junk = date(`d',"MDY")
+  drop `d'
+  rename junk `d'
+  format `d' %d
 }
 ```
 
 Later on in the same file you might want to convert another list of dates. Instead of copying over the same code, it would be better to define a helper file at the first point it's necessary, then use it whenever necessary:
 
 ```
-
 cap prog drop replaceDate
 prog def replaceDate
   syntax varlist, datetype(string)
@@ -47,11 +46,21 @@ prog def replaceDate
     tempvar junk 
     g `junk' = date(`var',"`datetype'")
     drop `var'
-    rename junk `var'
+    rename `junk' `var'
     format `var' %d
   }
 end
+
+replaceDate date1 date2 date3", datetype("MDY")
+
+...
+
+replaceDate date4 date5 date6, datetype("DMY")
 ```
+
+This approach has two advantages. First, it makes the code much easier to read by reducing the number of lines of code where we are actually manipulating the data. Second, it builds in flexibility. The first dates were in "MDY" format, while the second were in "DMY" format. Because we can build flexibility into programs, this lets us build cleaner, easier-to-debug code.
+
+**Important:** It's ok to create inline helper programs like the above. But if it's something that might be used in multiple do-files, save it as .ado in the ado folder rather than duplicating it.
 
 ### Merging
 
