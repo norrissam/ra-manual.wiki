@@ -65,9 +65,6 @@ In addition, the first dates were in "MDY" format, while the second were in "DMY
 **Important:** It's ok to create inline helper programs like the above. But if it's something that might be used in multiple do-files, save it as .ado in the ado folder rather than duplicating it.
 
 ### Merging
-
-  *  Guidelines for using `merge`
-
       *  Always specify the type of merge (`1:1`, `m:1`, or `1:m`). Failing to specify the merge type calls the old, non-robust version of merge.
 
       *  Never do many to many (`m:m`) merges, or at least, only do them when you have a very good reason.
