@@ -65,17 +65,17 @@ In addition, the first dates were in "MDY" format, while the second were in "DMY
 **Important:** It's ok to create inline helper programs like the above. But if it's something that might be used in multiple do-files, save it as .ado in the ado folder rather than duplicating it.
 
 ### Merging
-      *  Always specify the type of merge (`1:1`, `m:1`, or `1:m`). Failing to specify the merge type calls the old, non-robust version of merge.
+  *  Always specify the type of merge (`1:1`, `m:1`, or `1:m`). Failing to specify the merge type calls the old, non-robust version of merge.
 
-      *  Never do many to many (`m:m`) merges, or at least, only do them when you have a very good reason.
+  *  Never do many to many (`m:m`) merges, or at least, only do them when you have a very good reason.
 
-      *  Always include the `assert()` option to indicate what pattern of matched observations you expect.
+  *  Always include the `assert()` option to indicate what pattern of matched observations you expect.
 
-      *  Always include the `keep()` option to indicate which observations are to be kept from the merged data set.
+  *  Always include the `keep()` option to indicate which observations are to be kept from the merged data set.
 
-      *   Whenever possible, include the `keepusing()` option and enumerate explicitly what variables you intend to be adding to the dataset; you can include this option even when you are keeping all the variables from the using data.
+  *   Whenever possible, include the `keepusing()` option and enumerate explicitly what variables you intend to be adding to the dataset; you can include this option even when you are keeping all the variables from the using data.
 
-      *   Use the `nogen` option except when you plan to explicitly use the `_merge` variable later. You should never save a dataset that has `_merge` in it; if you need this variable later, give it a more informative name.
+  *   Use the `nogen` option except when you plan to explicitly use the `_merge` variable later. You should never save a dataset that has `_merge` in it; if you need this variable later, give it a more informative name.
 
 
 ### Miscellaneous
