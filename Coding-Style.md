@@ -21,6 +21,24 @@ Do-files should be organized into blocks by the purpose of the code.
 
 If you include a comment as a header like this for one major block of code, you should include a similar header for every block of code at the same logical place in the hierarchy. This is a case where redundant comments are allowed. The comments are not there to provide information, but to make the code easy to scan.
 
+### Loops
+
+Loops should end on the same line as they began, like this:
+
+```
+forv j = 1(1)10 {
+  ...
+}
+```
+
+not
+
+```
+forv j = 1(1)10 {
+  ...
+  }
+```
+
 ### Programs
 
 We encourage the use of helper programs. For example, suppose that you were converting dates from strings into Stata format dates. You might begin by looping over a list of dates like this:
