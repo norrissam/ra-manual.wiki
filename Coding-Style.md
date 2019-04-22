@@ -1,3 +1,4 @@
+### Structure
 
 Do-files should be organized into blocks by the purpose of the code.
 
@@ -21,22 +22,37 @@ Do-files should be organized into blocks by the purpose of the code.
 
 If you include a comment as a header like this for one major block of code, you should include a similar header for every block of code at the same logical place in the hierarchy. This is a case where redundant comments are allowed. The comments are not there to provide information, but to make the code easy to scan.
 
+### Commenting
+
+Use comments to describe what you are doing, either right above the code block or at the end of the line using the ```//``` 
+
+### Indenting
+
+Use spaces for indenting, rather than tabs (this can be enforced by setting your tab length to one space). Use indenting to increase the structure and readability of code. For example,
+
+```
+keep if (state==5 & year>1980) | ///
+        (state==6 & year>1990)
+```
+
+is much easier to read than if the entire expression was on one line.
+
+### Equalities and logical expressions
+
+Put a space between the ```&``` and ```|``` symbols, but not between equalities and inequalities. For example:
+
+```
+keep if state==5 & age>=18
+```
+
 ### Loops
 
-Loops should end on the same line as they began, like this:
+Loops should be indented two spaces. Loops should end on the same line as they began, like this:
 
 ```
 forv j = 1(1)10 {
   ...
 }
-```
-
-not
-
-```
-forv j = 1(1)10 {
-  ...
-  }
 ```
 
 ### Programs
