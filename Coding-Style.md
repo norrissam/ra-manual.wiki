@@ -23,19 +23,33 @@ If you include a comment as a header like this for one major block of code, you 
 
 ### Programs
 
-We encourage the use of helper programs. For example, instead of 
+We encourage the use of helper programs. For example, suppose that you were converting dates from strings into Stata format dates. You might begin by looping over a list of dates like this:
 
 ```
+local datelist "date1 date2 date3"
+foreach d of local datelist {
+  g junk = date(`var',"`datetype'")
+  drop `var'
+  rename junk `var'
+  format `var' %d
+}
+```
+
+Later on in the same file you might want to convert another list of dates. Instead of copying over the same code, it would be better to define a helper file at the first point it's necessary, then use it whenever necessary:
+
+```
+
 cap prog drop replaceDate
 prog def replaceDate
-	syntax varlist, datetype(string)
+  syntax varlist, datetype(string)
 	
-	foreach var of varlist `varlist' {
-		g junk = date(`var',"`datetype'")
-		drop `var'
-		rename junk `var'
-		format `var' %d
-	}
+  foreach var of varlist `varlist' {
+    tempvar junk 
+    g `junk' = date(`var',"`datetype'")
+    drop `var'
+    rename junk `var'
+    format `var' %d
+  }
 end
 ```
 
