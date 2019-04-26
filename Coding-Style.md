@@ -111,6 +111,30 @@ In addition, the first dates were in "MDY" format, while the second were in "DMY
 
   *   Use the `nogen` option except when you plan to explicitly use the `_merge` variable later. You should never save a dataset that has `_merge` in it; if you need this variable later, give it a more informative name.
 
+### Auxiliary files for concordances
+
+It is sometimes better *not* to hardcode concordances. For example, suppose that we wanted to use FIPS codes to refer to states, but only had string state names in the data. One approach would be to write
+
+```
+g fips = .
+replace fips = 1 if state=="Alabama" 
+...
+replace fips = 56 if state=="Wyoming"
+```
+
+but this is going to take 50 lines of hard-to-read, hard-to-debug code. A much better approach is to make an auxiliary file that stores this information in an easy-to-read table format. We store these files in the git repo in /auxil, where they are version controlled. For example, we might create /auxil/concord_fips_state.csv, which would have two columns, fips and state. Then, a few lines solution is: 
+
+```
+insheet using /auxil/concord_fips_state.csv
+keep state fips
+tempfile fips
+save `fips'
+
+use data.dta
+merge state m:1 using `fips', assert(2 3) keep(3) nogen
+```
+
+Note that this approach accommodates multiple state name keys in the concord_fips_state.csv, for example "Alabama" and "ALABAMA" could both point to fips code 1.
 
 ### Miscellaneous
 
