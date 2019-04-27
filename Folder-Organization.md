@@ -22,11 +22,12 @@ There are two ways of storing something on GitHub: regularly within the repo and
 
 The following types of files are the only files that can be stored regularly in the GitHub repository:
 * Diffable files (.txt, .csv, .do, etc.) that are under 10 MB.
+* .pdf and .png files that are under 10 MB 
 
 The following files can be stored in git-lfs:
-* Files that are not diffable (binaries, such as: .pdf, .dta, .rds, .ppt, etc.) but are under 10MB (or darn close...)
+* Files that are not diffable (binaries, such as: .dta, .rds, .ppt, etc.) but are under 10MB (or darn close...)
 * Diffable files that are over 10 MB.
-All non-diffable files should be added to the git-lfs tracking (e.g., `git lfs track *.pdf`). This will cause git to automatically place these files within git-lfs. Large diffable files should be added to lfs manually (e.g., `git lfs track output/data/somebigfile.txt`).
+All non-diffable files should be added to the git-lfs tracking (e.g., `git lfs track *.dta`). This will cause git to automatically place these files within git-lfs. Large diffable files should be added to lfs manually (e.g., `git lfs track output/data/somebigfile.txt`).
 
 ### Dropbox
 Dropbox stores all data files as well as other project documents.
@@ -42,6 +43,3 @@ Dropbox stores all data files as well as other project documents.
 
 ### Code structure
 In general, the code in code/cleaning will operate on data from Data/Raw and place it in Data/Intermediate while constructing final data, which will be placed in Data/Clean. Then code in code/analysis/ will take data from Data/Clean and construct figures and tables to be placed in /exhibits. We also want to be able to trace dependencies and keep the folders clean of unused files. Thus, to the extent that is reasonable, the cleaning code, analysis code, and data folders should have parallel structures. For example, data/raw and data/intermediate might both have a subfolder called censusData. Code in code/cleaning/censusData would clean the raw census data in data/raw/censusData and place it in data/intermediate/censusData.
-
-
-
