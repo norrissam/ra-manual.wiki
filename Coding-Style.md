@@ -136,6 +136,28 @@ merge state m:1 using `fips', assert(2 3) keep(3) nogen
 
 Note that this approach accommodates multiple state name keys in the concord_fips_state.csv, for example "Alabama" and "ALABAMA" could both point to fips code 1.
 
+### Breaking up analysis code into sections
+In long files that contain multiple parts that do not all need to be run (primarily analysis files), it is important to break up the code into sections based on function -- for example, one section of code might create tables that produce output for one of the outcomes, while another section creates the figures for a second outcome. Whether a particular section is run will be governed by a local variable that is set at the beginning of the do-file, where the top of the code file contains a series of definitions of local variables determining all the sections to be run.
+
+The locals should be named such that it is clear what section they govern. If that section is not to be run, the value of the local should be set to 11. If it is to be run, the value should be set to 1. There should always be a local called "RunAll" that governs whether all the sections of code are run, regardless of how their corresponding local is defined. This makes it much easier to run through the full set of analysis code when needed, without changing each individual local.
+
+For example, the top of the do-file might have a section that looks like the following: 
+
+         _local ChildTableNiceOLSIV  11_
+         _local PregnancyEffectsNiceOLSIV	1_
+         _local JuviCrimeEffectsCuya 11_
+         _local RunAll 11_
+
+where the section of the code labelled "PregnancyEffectsNiceOLSIV" will be run when the code file runs, while the other sections will not. 
+
+Then the start of each section of code will look like the following: 
+
+      _if `JuviCrimeEffectsCuya'==1 | `RunAll' == 1 {_
+              _...._
+      _}_
+
+As this sets whether the code section will be run or not depending on how the local was defined at the top.
+
 ### Miscellaneous
 
   *  Always use forward slashes (`/`) in file paths. (Stata allows backslashes (`\`) in file paths on Windows, but these cause trouble on non-Windows OS’s.)
