@@ -3,5 +3,5 @@ Our workflow for joint projects draws extensively from the [Gentzkow and Shapiro
 The workflow has three core principles:
 1. **One-stroke production**. The entire project, from initial data to all final results, tables, and figures, can be run from one command, typically code/master.do. This means that all intermediate steps (e.g. importing and analyzing data, taking a csv output table and inserting into the paper, compiling the paper) are fully automated. This prevents us from, for example, changing a data prep routine but forgetting to update all the results.
 2. **Coding for replication**. At the end of the project, we will publicly post all code and data that we are legally able to post. 
-3. **Unambiguous processes**. One the concept for the project has been decided on, any new collaborator should be able to jump in and continue where a previous person had left off. We keep task management (GitHub Issues) up-to-date. We have no half-finished or legacy files in the folders.
+3. **Unambiguous processes**. Once the concept for the project has been decided on, any new collaborator should be able to jump in and continue where a previous person had left off. We keep task management (GitHub Issues) up-to-date. We have no half-finished or legacy files in the folders.
 
