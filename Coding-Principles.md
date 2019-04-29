@@ -11,3 +11,4 @@ We generally want to follow the Gentzkow and Shapiro [code structure](https://gi
 * Code should also be version agnostic, so that team members (and future reproducers) get the same results no matter what version of software they are using. 
 * Whenever using an algorithm that requires random number generation (e.g., Monte Carlo simulation or bootstrapping), set the seed so that the results do not change every time the code is run.
 * As much as possible we would like to use object-oriented programming (OOP). It adds a layer of structure and simplification to large, complicated code. A nice introduction to OOP for Economics can be found [here](https://lectures.quantecon.org/py/python_oop.html). 
+* Every two months, one person will be assigned to delete old and unnecessary code/exhibits in order to keep our materials manageable.
