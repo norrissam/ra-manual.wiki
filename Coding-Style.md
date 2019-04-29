@@ -144,17 +144,17 @@ The locals should be named such that it is clear what section they govern. If th
 For example, the top of the do-file might have a section that looks like the following: 
 
          local ChildTableNiceOLSIV             11
-         _local PregnancyEffectsNiceOLSIV	1_
-         _local JuviCrimeEffectsCuya            11_
-         _local RunAll                          11_
+         local PregnancyEffectsNiceOLSIV	1
+         local JuviCrimeEffectsCuya            11
+         local RunAll                          11
 
 where the section of the code labelled "PregnancyEffectsNiceOLSIV" will be run when the code file runs, while the other sections will not. 
 
 Then the start of each section of code will look like the following: 
 
-      _if `JuviCrimeEffectsCuya'==1 | `RunAll' == 1 {_
-              _...._
-      _}_
+      if `JuviCrimeEffectsCuya'==1 | `RunAll' == 1 {
+              ....
+      }
 
 As this sets whether the code section will be run or not depending on how the local was defined at the top.
 
