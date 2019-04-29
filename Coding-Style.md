@@ -162,7 +162,7 @@ As this sets whether the code section will be run or not depending on how the lo
 
   *  Always use forward slashes (`/`) in file paths. (Stata allows backslashes (`\`) in file paths on Windows, but these cause trouble on non-Windows OS’s.)
 
-  *  Use `preserve`/`restore` sparingly. Excessive use can make code hard to follow; explicitly saving and opening data files is often better.
+  *  Use `preserve`/`restore` sparingly. Excessive use can make code hard to follow; explicitly saving and opening data files is often better. Stata's command `tempfile` is encouraged.
 
   *  When the number of variables needed from a dataset is not too large, list the variables explicitly in the `use` command.
 
