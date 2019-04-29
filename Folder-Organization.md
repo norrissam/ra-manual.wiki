@@ -8,7 +8,7 @@ GitHub and Dropbox have different features, which determine which file types we 
 The GitHub repo has two main folders: code and exhibits. 
 * /code contains master.do, and pathnames.do. master.do should run the entire project, including data cleaning, exhibit creation and compilation.
 * /code/cleaning contains all data prep code.
-* /code/Analysis contains all code to construct tables and figures.
+* /code/analysis contains all code to construct tables and figures.
 * /code/ado contains project-specific ado files.
 * /exhibits contains a .tex file of the currently relevant exhibits, and the compiled pdf (do not save the extra latex files like .aux to Github).
 
