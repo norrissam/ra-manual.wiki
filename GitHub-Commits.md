@@ -1,10 +1,8 @@
-You should have "atomic commits" on GitHub - that is, a commit should hang together around a single goal or topic. If you have made changes with different purposes since your last commit, it is good practice to add the changes in several logical batches.
+Intermediate or local commits are the domain of the programmer involved. The programmer has the liberty to best use these to track progress and inform others who are overseeing any local changes you are making. It may be helpful though to have "atomic commits" on GitHub - that is, a commit should hang together around a single goal or topic. If you have made changes with different purposes since your last commit, it is good practice to add the changes in several logical batches.
 
-Each commit should be made with a message that begins with a reference to the relevant issue(s) and ends with a brief summary of what the commit accomplishes. We reference issues using the syntax `#123` to create a link to issue #123. A commit command could be
+For any squash merge messages (i.e. the commits that will be viewed in the future), you should be more formal. Each commit should be made with a message that begins with a reference to the relevant issue(s) and ends with a brief summary of what the commit(s) accomplish(es). We reference issues using the syntax `#123` to create a link to issue #123. 
 
-`git commit -m "#123 Change something"` (or equivalent in Github desktop)
-
-A good commit message is concise and descriptive. Ideally, the message is a single line of text that explains what you did and why you did it. Below are some examples of good and bad commit messages
+A good commit message is concise and descriptive. Ideally, the message should succinctly explain what you did and why you did it. Below are some examples of good and bad commit messages
 
 * `"#123 Modify code.R to add number of observations to main regression table"` [Good]
 * `"#123 Modifying code.R"` [Bad, redundant with what git is recording]
