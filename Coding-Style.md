@@ -144,7 +144,7 @@ The locals should be named such that it is clear what section they govern. If th
 For example, the top of the do-file might have a section that looks like the following: 
 
          local ChildTableNiceOLSIV             11
-         local PregnancyEffectsNiceOLSIV	1
+         local PregnancyEffectsNiceOLSIV       1
          local JuviCrimeEffectsCuya            11
          local RunAll                          11
 
