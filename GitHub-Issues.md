@@ -4,7 +4,7 @@ We use GitHub for task management. Any quick question that would take less than 
 * Each task should have a final deliverable summarizing the results.
 * The form of the deliverable may be:
   - Content added to the draft, slides, or appendix
-  - A note in the project wiki
+  - A note for the project wiki
   - A final summary comment in the task comment thread (e.g., for tasks involving modifications to data preparation code that do not directly yield paper content or for small tasks where the deliverable content is no more than a paragraph or so of text)
 * The deliverable should be self-contained. It should usually begin with a concise summary of the conclusions (e.g., an answer to an empirical question or a modification to the code), followed by supporting detail. A user should be able to learn all relevant results from a task from the deliverable without looking back at the comment thread or task description. The source of any figures, tables, or statistics should also be clear; this will be automatic for markdown files or checked in drafts, slides, etc. so long as figures and tables are produced from links to checked-in files in the repository.
 * The final comment at the time a task is closed should include a clear, [revision-stable pointer](https://help.github.com/articles/getting-permanent-links-to-files/) to the deliverable -- usually a link along with additional information if needed (e.g., relevant page / table / figure numbers in the draft or line numbers in code).
