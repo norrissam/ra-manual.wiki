@@ -47,7 +47,7 @@ keep if state==5 & age>=18
 
 ### Loops
 
-Loops should be indented two spaces. Loops should end on the same line as they began, like this:
+Loops should be indented by one tab (i.e. two spaces). Loops should end on the same line as they began, like this:
 
 ```
 forv j = 1(1)10 {
