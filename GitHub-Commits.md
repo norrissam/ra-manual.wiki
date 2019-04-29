@@ -2,7 +2,7 @@ Intermediate or local commits are the domain of the programmer involved. The pro
 
 For any squash merge messages (i.e. the commits that will be viewed in the future), you should be more formal. Each commit should be made with a message that begins with a reference to the relevant issue(s) and ends with a brief summary of what the commit(s) accomplish(es). We reference issues using the syntax `#123` to create a link to issue #123. 
 
-A good commit message is concise and descriptive. Ideally, the message should succinctly explain what you did and why you did it. Below are some examples of good and bad commit messages
+A good commit message is concise and descriptive. The message should explain what you did and why you did it. Below are some examples of good and bad commit messages
 
 * `"#123 Modify code.R to add number of observations to main regression table"` [Good]
 * `"#123 Modifying code.R"` [Bad, redundant with what git is recording]
