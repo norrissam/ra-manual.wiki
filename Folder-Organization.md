@@ -14,6 +14,8 @@ The GitHub repo has two main folders: code and exhibits.
 
 * /exhibits contains /tab and /fig subfolders with tables and figures. Each can contain subfolders by theme (e.g., placebo for placebo checks).
 
+Each project will have a Github wiki to record major decisions (information to be referenced in the paper) and minor decisions (unlikely to be referenced in the paper). For any references to material outside this project that may eventually be useful for the paper, we will also include them here.
+
 The repo may also include a notes folder for plain text notes that we would like to be versioned.
 
 GitHub likes to keep total storage low, and will not allow users to push files larger than 100MB. If for some reason a code or output file is larger than about 10 MB, then we should store it on Dropbox.
