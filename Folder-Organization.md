@@ -18,17 +18,6 @@ The repo may also include a notes folder for plain text notes that we would like
 
 GitHub likes to keep total storage low, and will not allow users to push files larger than 100MB. If for some reason a code or output file is larger than about 10 MB, then we should store it on Dropbox.
 
-There are two ways of storing something on GitHub: regularly within the repo and in git-lfs ([download git-lfs](https://git-lfs.github.com/) and see [additional info](https://github.com/blog/2079-managing-large-files-with-git-lfs), including GitHub desktop implementation).
-
-The following types of files are the only files that can be stored regularly in the GitHub repository:
-* Diffable files (.txt, .csv, .do, etc.) that are under 10 MB.
-* .pdf and .png files that are under 10 MB 
-
-The following files can be stored in git-lfs:
-* Files that are not diffable (binaries, such as: .dta, .rds, .ppt, etc.) but are under 10MB (or darn close...)
-* Diffable files that are over 10 MB.
-All non-diffable files should be added to the git-lfs tracking (e.g., `git lfs track *.dta`). This will cause git to automatically place these files within git-lfs. Large diffable files should be added to lfs manually (e.g., `git lfs track output/data/somebigfile.txt`).
-
 ### Dropbox
 Dropbox stores all data files as well as other project documents.
 * ~/ProjectName/Data/Raw stores all original data files that are used in the analysis. 
