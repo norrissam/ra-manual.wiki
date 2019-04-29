@@ -28,7 +28,7 @@ Use comments to describe what you are doing, either right above the code block o
 
 ### Indenting
 
-Use spaces for indenting, rather than tabs (this can be enforced by setting your tab length to one space). Use indenting to increase the structure and readability of code. For example,
+We will use tabs for indenting with each member of the team required to use 2 space tabs (this can usually be changed in the preferences menu of your text editor). Use indenting to increase the structure and readability of code. For example,
 
 ```
 keep if (state==5 & year>1980) | ///
