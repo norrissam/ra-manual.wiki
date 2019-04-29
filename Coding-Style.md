@@ -143,10 +143,10 @@ The locals should be named such that it is clear what section they govern. If th
 
 For example, the top of the do-file might have a section that looks like the following: 
 
-         _local ChildTableNiceOLSIV  11_
+         local ChildTableNiceOLSIV             11
          _local PregnancyEffectsNiceOLSIV	1_
-         _local JuviCrimeEffectsCuya 11_
-         _local RunAll 11_
+         _local JuviCrimeEffectsCuya            11_
+         _local RunAll                          11_
 
 where the section of the code labelled "PregnancyEffectsNiceOLSIV" will be run when the code file runs, while the other sections will not. 
 
