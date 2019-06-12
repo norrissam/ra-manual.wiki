@@ -35,7 +35,16 @@ keep if (state==5 & year>1980) | ///
         (state==6 & year>1990)
 ```
 
-is much easier to read than if the entire expression was on one line.
+is much easier to read than if the entire expression was on one line. Do similarly with preserves:
+
+```
+preserve
+  keep if state==5
+  collapse gdp, by(year)
+  tempfile gdp5
+  save `gdp5'
+restore
+```
 
 ### Equalities and logical expressions
 
