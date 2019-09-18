@@ -8,3 +8,6 @@ A good commit message is concise and descriptive. The message should explain wha
 * `"#123 Modifying code.R"` [Bad, redundant with what git is recording]
 
 Commits should almost always be made in a branch that corresponds to a [GitHub issue](https://github.com/norrissam/solitary/wiki/GitHub-Issues) rather than in the master branch. Commits are then brought into the master via a pull request.
+
+Keeping branches up to date
+
