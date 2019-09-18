@@ -9,5 +9,14 @@ A good commit message is concise and descriptive. The message should explain wha
 
 Commits should almost always be made in a branch that corresponds to a [GitHub issue](https://github.com/norrissam/solitary/wiki/GitHub-Issues) rather than in the master branch. Commits are then brought into the master via a pull request.
 
-Keeping branches up to date
+#### Keeping branches up to date
 
+Before merging branches back into master, you should always merge master into the branch to make sure that there are no conflicts. This can be done on the command line:
+
+```
+git fetch origin         # gets latest changes made to master
+git checkout feature     # switch to your feature branch
+git merge master         # merge with master
+# resolve any merge conflicts here
+git push origin feature  # push branch and update the pull request
+```
