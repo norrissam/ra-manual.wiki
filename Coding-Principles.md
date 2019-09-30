@@ -26,6 +26,8 @@ However, this would be wrong if pid date_crime was non-unique. Then, crimes occu
 ### Keys
 * Each dataset has a valid (unique, non-missing) key. For example, you might have dataset of US county characteristics, e.g. square miles and 1969 population, with one row for each county, and the key being the stateFIPS+countyFIPS.
 * Keep datasets normalized (meaning that they contain only variables at the same logical level as the key) as late in the data preparation process as possible. Once you merge a state-level dataset with a county-level dataset, the state-level variables are recorded many times (one for each county). This takes a lot of space and can also confuse other aspects of data preparation.
+
+### Interoperability
 * Code should be system agnostic, in that once user-specific directories are identified at the top of the code, along with a query for the identity of the user, the code can be run from any team member's machine without having to manually change the program's working directory.
   - File paths should always use forward slashes (`/`) rather than backslashes (`\`) to avoid problems on non-Windows OS's.
   - Best practice is to include a short piece of code in the /code directory that can other routines can call to obtain directory paths. In Stata, this can be accomplished through the use of the [include](http://www.stata.com/help.cgi?include) command. Thus, each routine need only point to each user's /code directory rather than the full set of sub-directories. This approach avoids the need to modify every routine should we decide to re-organize the directory structure at a later date.
