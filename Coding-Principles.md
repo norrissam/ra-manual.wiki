@@ -9,8 +9,8 @@ We generally want to follow the Gentzkow and Shapiro [code structure](https://gi
 
 Most mistakes come from incorrect merges and sorts. To try to avoid these mistakes:
 * Always use the modern `merge` command, (e.g., `merge 1:1 id using ...`) rather than the old `merge` command (`merge id using ...`). The modern command alerts you when what you thought was a 1:1 merge is not, allowing you to fix the issue.
-- Whenever possible, use the assert statement in merge. For example, suppose that you are merging defendant age into a file of defendants. We might expect that we have a measure of age for all defendants. If so, then we can assert(2 3), indicating that there should be no defendant with no age measure.
-- Unless the _merge statement is necessary post-merge, use nogen
+  - Whenever possible, use the assert statement in merge. For example, suppose that you are merging defendant age into a file of defendants. We might expect that we have a measure of age for all defendants. If so, then we can assert(2 3), indicating that there should be no defendant with no age measure.
+  - Unless the _merge statement is necessary post-merge, use nogen
 * Often, we sort the data and then conduct an operation that depends on the order of files. *Always* assert that the sort is unique before doing so.
 
 For example, suppose that we had a dataset where each row was a defendant id `pid`, a crime id `crime_id` and the date of an alleged crime `date_crime`. We would like to calculate a measure of the number of crimes that the defendant has been accused of at each date. One way to calculate this would be
