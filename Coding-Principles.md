@@ -4,6 +4,7 @@ We generally want to follow the Gentzkow and Shapiro [code structure](https://gi
 * The entire project, from initial data to compiling the paper pdf, can be run from one command, typically `code/master.do`. This shell script will call other files, e.g. Stata, R, Matlab, and Python.
   - Do not manually pre-process data, e.g. manipulate Excel sheets, before importing into R or Stata. All data processing, beginning with the original file, should be automated and called from master.do.
   - To keep code/master.do from getting too long and unwieldy, master.do may instead call sub-batch files that group together calls to functionally-related Stata, R, etc. code (e.g., master_analysis.do, master_cleaning.do, etc.)
+* This includes tables and figures. You should never update .tex files to display the information correctly. Our in-house table creation files (the `balanceTable.ado`, `MultiPartTab` suite, and `tabnoteWidth.ado`) can handle the vast majority of tasks. Those programs should be extended where necessary, or new ones written.
 
 ### Sorts
 Most mistakes come from incorrect merges or sorts. The most important principle in trying to avoid these mistakes is to build your code so that it breaks as soon as the data doesn't look like you thought it did when you wrote the code. Specifically:
