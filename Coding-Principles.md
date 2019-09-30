@@ -5,12 +5,13 @@ We generally want to follow the Gentzkow and Shapiro [code structure](https://gi
   - Do not manually pre-process data, e.g. manipulate Excel sheets, before importing into R or Stata. All data processing, beginning with the original file, should be automated and called from master.do.
   - To keep code/master.do from getting too long and unwieldy, master.do may instead call sub-batch files that group together calls to functionally-related Stata, R, etc. code (e.g., master_analysis.do, master_cleaning.do, etc.)
 
-### Merges and sorts
-
-Most mistakes come from incorrect merges and sorts. To try to avoid these mistakes:
+### Merges 
+Most mistakes come from incorrect merges or sorts. To try to avoid these mistakes:
 * Always use the modern `merge` command, (e.g., `merge 1:1 id using ...`) rather than the old `merge` command (`merge id using ...`). The modern command alerts you when what you thought was a 1:1 merge is not, allowing you to fix the issue.
   - Whenever possible, use the assert statement in merge. For example, suppose that you are merging defendant age into a file of defendants. We might expect that we have a measure of age for all defendants. If so, then we can assert(2 3), indicating that there should be no defendant with no age measure.
   - Unless the _merge statement is necessary post-merge, use nogen
+
+### Sorts
 * Often, we sort the data and then conduct an operation that depends on the order of files. *Always* assert that the sort is unique before doing so.
 
 For example, suppose that we had a dataset where each row was a defendant id `pid`, a crime id `crime_id` and the date of an alleged crime `date_crime`. We would like to calculate a measure of the number of crimes that the defendant has been accused of at each date. One way to calculate this would be
