@@ -20,3 +20,12 @@ git merge master         # merge with master
 # resolve any merge conflicts here
 git push origin feature  # push branch and update the pull request
 ```
+
+#### Comparing commits
+
+Sometimes it will be necessary to compare versions of code to understand why results have changed. You can do this by tracking down the commits (ie from the commit history in the code tab), and then editing the below url:
+
+https://github.com/<owner name>/<repo name>/compare/<hash 1>..<hash 2>
+
+you fill in the < > fields, where the owner name is probably norrissam, the repo name should be self evident, and the hash's are the 7 character alphanumeric commit identifiers (e.g. a25d90e). You can access these in the commit history or the pull request (the url will look something like https://github.com/norrissam/ref-judge/tree/c4b564a092e27a7c063729bd36adc2e2659926bb, but just take the first seven characters of the hash, ie  c4b564a).
+
