@@ -1,7 +1,6 @@
 * [Software Setup](https://github.com/norrissam/ra-manual/wiki/Software-setup)
 * [Folder Organization](https://github.com/norrissam/ra-manual/wiki/Folder-Organization)
 * Project Management
-  - [Project Outline](https://github.com/norrissam/ra-manual/wiki/Project-Outline)
   - [GitHub Issues](https://github.com/norrissam/ra-manual/wiki/GitHub-Issues)
   - [GitHub Commits](https://github.com/norrissam/ra-manual/wiki/GitHub-Commits)
   - [Meetings](https://github.com/norrissam/ra-manual/wiki/Meetings)
