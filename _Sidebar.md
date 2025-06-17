@@ -1,5 +1,4 @@
 * [Principles](https://github.com/norrissam/ra-manual/wiki/Principles)
-* [Overview](https://github.com/norrissam/ra-manual/wiki/Overview)
 * [Software Setup](https://github.com/norrissam/ra-manual/wiki/Software-setup)
 * [Folder Organization](https://github.com/norrissam/ra-manual/wiki/Folder-Organization)
 * Project Management
