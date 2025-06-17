@@ -1,0 +1,2 @@
+I owe a tremendous debt to the [Gentzkow and Shapiro RA manual on GitHub](https://github.com/gslab-econ/ra-manual/wiki), which I used as a base for my own system. An overview of their system is the PDF [_Code and Data for the Social Sciences: A Practitioner's Guide_](https://web.stanford.edu/~gentzkow/research/CodeAndData.pdf). While outdated on some of the specifics (e.g., SVN vs GitHub), this overview is a worthwhile read on principles for managing code and data. 
+
