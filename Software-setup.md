@@ -1,7 +1,10 @@
 Below are links to installing and setting up the software we will commonly use (whether you are on a PC or a Mac), along with links to useful software manuals:
 
 
-### Software installs
+### Software
+#### Conda and version control
+For projects that use Python, it's important to use a conda environment to ensure that everyone is using the same versions of software. [XX explain yml files]
+
 #### GitHub
 We use GitHub for task management and software version control. Send your GitHub username to the group member in charge of setting up the GitHub repository, so that you can be added.
 If you have not used GitHub before, [join GitHub](https://github.com/join) and also either [install GitHub desktop](https://desktop.github.com/) or [install Git](https://git-scm.com/downloads) ([Git for Windows](https://git-for-windows.github.io/) here). 
