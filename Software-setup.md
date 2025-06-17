@@ -12,20 +12,12 @@ Resources for learning git and GitHub workflow:
 - [GitHub cheat sheet](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
 - [10-minute GitHub guide](https://guides.github.com/activities/hello-world/)
 - [Practical GitHub guide](https://stackoverflow.com/questions/315911/git-for-beginners-the-definitive-practical-guide)
-- [Mastering markdown](https://guides.github.com/features/mastering-markdown/)
-
-
-#### Slack
-We use [Slack](https://slack.com/) for: (1) brief communications and questions that can be easily resolved without creating a formal GitHub issue; and (2) recording meeting notes. [Download](https://get.slack.help/hc/en-us/articles/218080037-Getting-started-for-new-users#3.-download-our-desktop-and-mobile-apps) desktop and mobile apps for Slack.
-- [Beginner Slack guide](https://get.slack.help/hc/en-us/articles/115004071768)
-- [Working in Slack](https://get.slack.help/hc/en-us/articles/115004056967)
-- [Slack Posts](https://get.slack.help/hc/en-us/articles/203950418)
 
 #### Dropbox
 Data is stored in Dropbox. You should have a paid account.
 
 #### Latex
-We write papers in latex. You will need a latex compiler from [MikTex](https://miktex.org/) as well as a text editor that integrates with MikTex. [TeXstudio](http://www.texstudio.org/) and [WinEdt](http://www.winedt.com/) are two options, among others, you might consider.
+We write papers in latex. You will need to download [latex](https://www.latex-project.org/get/) as well as an editor (I like [texmaker](https://www.xm1math.net/texmaker/).
 
 #### Stata
 When possible, data analysis will be done in [Stata](http://www.stata.com/). A university license may be available, or you can [order Stata directly](http://www.stata.com/order/). 
@@ -34,7 +26,7 @@ When possible, data analysis will be done in [Stata](http://www.stata.com/). A u
 - An Introduction to Modern Econometrics Using Stata, hard copy
 
 #### Python
-Python is a flexible programming language with many uses. We use it principally for scraping and parsing.
+Python is a flexible programming language with many uses. We use it principally for structural models.
 - [Install Python 2](https://www.python.org/downloads/).
 - [Software Carpentry](http://swcarpentry.github.io/python-novice-inflammation/)
 - [Dive into Python](http://www.diveintopython.net/)
