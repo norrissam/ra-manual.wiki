@@ -19,7 +19,7 @@ g black = race=="B" if race!=""
 
 Indent one tab (two spaces) after braces and after preserves. This improves code readability by making it clear when and at what level an operation is happening at. For example:
 ```
-eststo clear:
+eststo clear
 foreach y in wages employment {
   forv t = 1(1)4 {
     eststo: reg `y'_y`t' incar    
