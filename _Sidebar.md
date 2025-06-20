@@ -1,5 +1,5 @@
 * [Software Setup](https://github.com/norrissam/ra-manual/wiki/Software-setup)
-* [Software Setup](https://github.com/norrissam/ra-manual/wiki/Stata-setup)
+* [Stata Setup](https://github.com/norrissam/ra-manual/wiki/Stata-setup)
 * [Folder Organization](https://github.com/norrissam/ra-manual/wiki/Folder-Organization)
 * Project Management
   - [GitHub Issues](https://github.com/norrissam/ra-manual/wiki/GitHub-Issues)
