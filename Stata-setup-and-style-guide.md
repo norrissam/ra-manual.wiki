@@ -8,14 +8,24 @@ Stata should be set up to have two spaces per tab. This ensures that do-files wi
 Variable names should be short but informative. use underscores rather than camelStyle. Use variable labels to clarify variable names if necessary.
 
 #### Assigning values and logical operators
-Use " = " for defining variables, "==" for logicals
+Use " = " for defining variables, "==" for logicals. This improves readability by making it immediately claer whether an expression is part of a logical operator or an assignment.
 
+For example:
 ```
-xx
+g black = race=="B" if race!=""
 ```
 
+#### Intentation
 
-indent one tab after braces and after preserve. proper spacing improves readability
+Indent one tab (two spaces) after braces and after preserves. This improves code readability by making it clear when and at what level an operation is happening at. For example:
+```
+eststo clear:
+foreach y in wages employment {
+  forv t = 1(1)4 {
+    eststo: reg `y'_y`t' incar    
+  }
+}
+```
 
 
 comment before code block
