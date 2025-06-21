@@ -5,7 +5,7 @@ Stata should be set up to have two spaces per tab. This ensures that do-files wi
 ### Style guide
 
 #### Variable names and labels
-Variable names should be short but informative. use underscores rather than camelStyle. Use variable labels to clarify variable names if necessary.
+Variable names should be short but informative. use underscores rather than camelStyle. Use variable labels to clarify variable names if necessary. To the extent possible, variables should be labelled in cleaning files rather than analysis files.
 
 #### Assigning values and logical operators
 Use " = " for defining variables, "==" for logicals. This improves readability by making it immediately claer whether an expression is part of a logical operator or an assignment.
@@ -45,16 +45,30 @@ forv j in 180 365 {
 Spacing should also be used to improve readability when you are doing similar operations. For example:
 ```
 label var n_prev_cases "Number of previous cases"
-label var fel_case     "Current case is a felony" 
+label var fel_case     "Case includes felony felony charges" 
 ```
 is much clearer than
 ```
 label var n_prev_cases "Number of previous cases"
-label var fel_case "Current case is a felony" 
+label var fel_case "Case includes felony felony charges" 
 ```
 
-comment before code block
-label variables in cleaning (to the extent possible)
+This is particularly useful for splitting logical conditions across lines. 
+```
+keep if reason_desc=="SHOCK INCARC/YOA BOOT" | ///
+	reason_desc=="YOA TERM SATISFIED" | ///
+	status_desc=="YOA PAROLE - CONDITIONAL" | ///
+        status_desc=="INTENSIVE SUPERVISION" 
+```
+
+```
+replace case_type = 3 if fel_case==1 | ///
+                         regexm(charge_list, "M1")
+```
+
+
+#### Commenting and spacing
+
 use inlist() rather than var=="a" | var=="b"
 Align if conditions if putting on a new line. Put &'s or |'s on the end of the prior line. 
 I.e. [show a nice if condition]
