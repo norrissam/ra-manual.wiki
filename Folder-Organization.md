@@ -1,8 +1,4 @@
-We store project files on both the GitHub repo and a Dropbox folder. 
-
-There is one important principle: all files on GitHub and Dropbox must ultimately be either completed (clean, documented, and checked into the system ready for others to use them) or abandoned (all files deleted), but never left indefinitely in a half-finished state. For storing intermediate work and personal files, you could set up a separate Dropbox folder called ProjectName-Personal.
-
-GitHub and Dropbox have different features, which determine which file types we store on them. GitHub cannot store large files, but it keeps complete version histories and makes it easy to roll back to previous versions. Dropbox can store large files, but it may keep incomplete version histories (depending on your Dropbox account) and makes it difficult to comprehensively roll back to previous versions. We thus store all code and final output files on GitHub, while we store large data files and various other project files (e.g., literature and notes), on Dropbox.
+We store project files on both the GitHub repo and a Dropbox folder. All code and code-like inputs (see below) as well as exhibit outputs should live in the GitHub repo where they can be version controlled. All data should live in the Dropbox, which can accomodate large data files.
 
 ### GitHub repository
 The GitHub repo has two main folders: code and exhibits. 
