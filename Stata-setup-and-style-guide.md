@@ -53,18 +53,24 @@ label var n_prev_cases "Number of previous cases"
 label var fel_case "Case includes felony felony charges" 
 ```
 
-This is particularly useful for splitting logical conditions across lines. 
+#### Spacing and logical operations
+Long logical conditions (three or more ifs or ors) should be split across multiple lines. Operators should go before the line break, and the logical conditions should be aligned with spaces.
+
+For example,
 ```
 keep if reason_desc=="SHOCK INCARC/YOA BOOT" | ///
 	reason_desc=="YOA TERM SATISFIED" | ///
 	status_desc=="YOA PAROLE - CONDITIONAL" | ///
         status_desc=="INTENSIVE SUPERVISION" 
 ```
+if much easier to read than if it was all on one line. Even better is 
+```
+keep if inlist(reason_desc,"SHOCK INCARC/YOA BOOT","YOA TERM SATISFIED") | ///
+	inlist(status_desc=,"YOA PAROLE - CONDITIONAL","INTENSIVE SUPERVISION")
+```
+which simplifies and streamlines the logical operation.
 
-```
-replace case_type = 3 if fel_case==1 | ///
-                         regexm(charge_list, "M1")
-```
+
 
 
 #### Commenting and spacing
