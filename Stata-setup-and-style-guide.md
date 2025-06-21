@@ -68,13 +68,4 @@ if much easier to read than if it was all on one line. Even better is
 keep if inlist(reason_desc,"SHOCK INCARC/YOA BOOT","YOA TERM SATISFIED") | ///
 	inlist(status_desc=,"YOA PAROLE - CONDITIONAL","INTENSIVE SUPERVISION")
 ```
-which simplifies and streamlines the logical operation.
-
-
-
-
-#### Commenting and spacing
-
-use inlist() rather than var=="a" | var=="b"
-Align if conditions if putting on a new line. Put &'s or |'s on the end of the prior line. 
-I.e. [show a nice if condition]
+which simplifies and streamlines the logical operation. In general, inlist should be used instead of multiple or conditions chained together when possible.
