@@ -15,7 +15,7 @@ For example:
 g black = race=="B" if race!=""
 ```
 
-#### Intentation
+#### Indentation
 
 Indent one tab (two spaces) after braces and after preserves. This improves code readability by making it clear when and at what level an operation is happening at. For example:
 ```
@@ -27,6 +27,31 @@ foreach y in wages employment {
 }
 ```
 
+#### Commenting and spacing
+
+Comments should succinctly describe what the following code is doing. Spacing can make it clear which code a comment pertains to:
+```
+// calculate time to next case
+bys id (date_filed): g time_to_next = date_filed[_n+1] - date_filed if id==id[_n+1]
+label var time_to_next "Time to next case"
+
+// make indicator for next case within x days
+forv j in 180 365 {
+  g next_case_within`j' = time_to_next<=`j'
+  label var next_case_within`j' "Next case within `j' days"
+}
+```
+
+Spacing should also be used to improve readability when you are doing similar operations. For example:
+```
+label var n_prev_cases "Number of previous cases"
+label var fel_case     "Current case is a felony" 
+```
+is much clearer than
+```
+label var n_prev_cases "Number of previous cases"
+label var fel_case "Current case is a felony" 
+```
 
 comment before code block
 label variables in cleaning (to the extent possible)
