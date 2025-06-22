@@ -1,11 +1,7 @@
 * [Meetings](https://github.com/norrissam/ra-manual/wiki/Meetings)
 * [Software Setup](https://github.com/norrissam/ra-manual/wiki/Software-setup)
+* [GitHub Workflow](https://github.com/norrissam/ra-manual/wiki/GitHub-Workflow)
 * [Stata Setup and Style Guide](https://github.com/norrissam/ra-manual/wiki/Stata-setup-and-style-guide)
-* [Folder Organization](https://github.com/norrissam/ra-manual/wiki/Folder-Organization)
-* Project Management
-  - [GitHub Workflow](https://github.com/norrissam/ra-manual/wiki/GitHub-Workflow)
-  - [GitHub Issues](https://github.com/norrissam/ra-manual/wiki/GitHub-Issues)
-  - [GitHub Commits](https://github.com/norrissam/ra-manual/wiki/GitHub-Commits)
 * [Coding Principles](https://github.com/norrissam/ra-manual/wiki/Coding-Principles)
 * [Coding Style](https://github.com/norrissam/ra-manual/wiki/Coding-Style)
 * [Table Style](https://github.com/norrissam/ra-manual/wiki/Table-Style)
