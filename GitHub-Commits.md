@@ -1,25 +1,25 @@
-Intermediate or local commits are the domain of the programmer involved. The programmer has the liberty to best use these to track progress and inform others who are overseeing any local changes you are making. It may be helpful though to have "atomic commits" on GitHub - that is, a commit should hang together around a single goal or topic. If you have made changes with different purposes since your last commit, it is good practice to add the changes in several logical batches.
+Our workflow is organized around GitHub branches. Each discrete task should be done in its own GitHub branch. Usually these are made directly from main. The branch should be called something informative, like ```calculate-recidivism```. 
 
-For any squash merge messages (i.e. the commits that will be viewed in the future), you should be more formal. Each commit should be made with a message that begins with a reference to the relevant issue(s) and ends with a brief summary of what the commit(s) accomplish(es). We reference issues using the syntax `#123` to create a link to issue #123. 
+In each branch, you can make as many intermediate commits as you like. In fact, it is good practise to do so to keep track of what you've done. Feel free to include informative notes and commit messages in the intermediate commits.
 
-A good commit message is concise and descriptive. The message should explain what you did and why you did it. Below are some examples of good and bad commit messages
+When the task is done, the branch should be merged back into main via a pull request.
 
-* `"#123 Modify code.R to add number of observations to main regression table"` [Good]
-* `"#123 Modifying code.R"` [Bad, redundant with what git is recording]
 
-Commits should almost always be made in a branch that corresponds to a [GitHub issue](https://github.com/norrissam/solitary/wiki/GitHub-Issues) rather than in the master branch. Commits are then brought into the master via a pull request.
+#### Keeping branches up to date and managing conflicts
 
-#### Keeping branches up to date
+When you create a pull request, it will tell you if there are any conflicts. These are sometimes trivial (updated exhibits pdfs always create conflicts), but sometimes there are conflicts in the code that take more care to resolve.
 
-Before merging branches back into master, you should always merge master into the branch to make sure that there are no conflicts. This can be done on the command line:
+If there are conflicts, you can fix them by merging main into the branch and resolving conflicts. This can be done on the command line:
 
 ```
 git fetch origin         # gets latest changes made to master
 git checkout feature     # switch to your feature branch
-git merge master         # merge with master
+git merge main         # merge with master
 # resolve any merge conflicts here
 git push origin feature  # push branch and update the pull request
 ```
+
+(NB: all of these steps can be done in GitHub Desktop except for ```git merge main```.)
 
 #### Comparing commits
 
