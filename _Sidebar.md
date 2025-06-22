@@ -5,7 +5,7 @@
 * [Coding Principles](https://github.com/norrissam/ra-manual/wiki/Coding-Principles)
 * [Coding Style](https://github.com/norrissam/ra-manual/wiki/Coding-Style)
 * Style Guide
-- [Table Style](https://github.com/norrissam/ra-manual/wiki/Table-Style)
+   - [Table Style](https://github.com/norrissam/ra-manual/wiki/Table-Style)
 * [Production Tasks](https://github.com/norrissam/ra-manual/wiki/Production-Tasks)
 * [Paper Style Guidelines](https://github.com/norrissam/ra-manual/wiki/Paper-Style-Guidelines)
 * [PhD Application](https://github.com/norrissam/ra-manual/wiki/PhD-Application)
