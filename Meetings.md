@@ -1,2 +1,1 @@
-### Meetings
 We have standing meetings at 9:30 on Monday, Wednesday, and Friday. These should usually be in Sam's office, but can sometimes be on Zoom if necessary. In each meeting we discuss the results from the work that has been done in the intervening time, and make plans for the next tranche of work.
