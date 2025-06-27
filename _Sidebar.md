@@ -8,7 +8,6 @@
 * [Exhibits](https://github.com/norrissam/ra-manual/wiki/Exhibits)
    - [Tables](https://github.com/norrissam/ra-manual/wiki/Tables)
    - [Figures](https://github.com/norrissam/ra-manual/wiki/Figures)
-* [Production Tasks](https://github.com/norrissam/ra-manual/wiki/Production-Tasks)
 * [Paper Style Guidelines](https://github.com/norrissam/ra-manual/wiki/Paper-Style-Guidelines)
 * [PhD Application](https://github.com/norrissam/ra-manual/wiki/PhD-Application)
 
