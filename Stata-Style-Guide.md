@@ -135,5 +135,5 @@ foreach y in wages taxes {
 
   *  Use `preserve`/`restore` sparingly. Excessive use can make code hard to follow; explicitly saving and opening data files is often better. Stata's command `tempfile` is encouraged.
 
-  *  When the number of variables needed from a dataset is not too large, list the variables explicitly in the `use` command.
+  *  When the number of variables needed from a dataset is not too large, list the variables explicitly in the `use` command. This makes the code work faster and use less memory, and makes it easier to read because it's clear exactly what variables are present.
 
