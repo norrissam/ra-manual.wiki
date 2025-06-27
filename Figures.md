@@ -3,7 +3,7 @@ The background should always be white
 ```
 graphregion(color(white))
 ```
-Here are some good colors for lines and markers:
+Here are some good RGB colors for lines and markers:
 ```
 red-pink: 216 27 96
 blue: 30 136 229
@@ -11,6 +11,8 @@ green: 68 128 63
 orange: 255 193 7
 other stata options: midblue, cranberry
 ```
+To use these as a color, put the rbg code in quotes (e.g., ```, ... color("216 27 96")''').
+
 Axis labels should be informative ...
 
 Graphs should be legible in black and white:
