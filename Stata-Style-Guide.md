@@ -8,10 +8,10 @@
 
 For example, the top of the do-file might have a section that looks like the following: 
 ```
-local ChildTableNiceOLSIV             11
+local ChildTableNiceOLSIV             0
 local PregnancyEffectsNiceOLSIV       1
-local JuviCrimeEffectsCuya            11
-local RunAll                          11
+local JuviCrimeEffectsCuya            0
+local RunAll                          0
 ```
 where the section of the code labelled `PregnancyEffectsNiceOLSIV` will be run when the code file runs, while the other sections will not. 
 
