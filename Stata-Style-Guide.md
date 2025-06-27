@@ -114,7 +114,7 @@ keep if reason_desc=="SHOCK INCARC/YOA BOOT" | ///
 if much easier to read than if it was all on one line. Even better is: 
 ```
 keep if inlist(reason_desc,"SHOCK INCARC/YOA BOOT","YOA TERM SATISFIED") | ///
-	inlist(status_desc=,"YOA PAROLE - CONDITIONAL","INTENSIVE SUPERVISION")
+	inlist(status_desc,"YOA PAROLE - CONDITIONAL","INTENSIVE SUPERVISION")
 ```
 which simplifies and streamlines the logical operation. In general, inlist should be used instead of multiple or conditions chained together when possible.
 
