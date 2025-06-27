@@ -119,7 +119,7 @@ keep if inlist(reason_desc,"SHOCK INCARC/YOA BOOT","YOA TERM SATISFIED") | ///
 which simplifies and streamlines the logical operation. In general, inlist should be used instead of multiple or conditions chained together when possible.
 
 
-### Loops
+#### Loops
 Loops should be indented by one tab (i.e. two spaces). Indentation is especially important for nested loops. Loops should end on the same line as they began, like this:
 ```
 foreach y in wages taxes {
@@ -129,7 +129,7 @@ foreach y in wages taxes {
 }
 ```
 
-### Miscellaneous
+#### Miscellaneous
 
   *  Always use forward slashes (`/`) in file paths. (Stata allows backslashes (`\`) in file paths on Windows, but these cause trouble on non-Windows OS’s.)
 
