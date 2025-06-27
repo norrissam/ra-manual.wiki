@@ -11,21 +11,6 @@ During your time as an RA you can improve how PhD programs will evaluate you on 
 
 The rest is largely up to you. However, I can contribute to the other aspects of your application by advising you on courses, providing feedback on application materials, and giving you guidance on independent research. In addition, my letter will allow me to make credible statements about “softer” elements of your application, such as the quality of independent research you have done.
 
-### Quarterly review
-At the end of each academic quarter, we will have a meeting to discuss:
-* RA work.
-* Classes.
-* Your research.
-* Other decisions/issues related to your application.
-You are responsible for scheduling this meeting. Please e-mail me by week 9 of the quarter to schedule the meeting. When you e-mail, please include the following information in your e-mail:
-* Grades from any courses you have taken at Chicago or other institutions in previous quarters.
-* A list of courses taken in the current quarter with whatever information you have on grade outcomes (exam grades, problem set grades, etc.)
-* A brief summary of the main areas of RA work you have been involved in over the past quarter.
-* An outline of any other issues you wish to discuss regarding your progress.
-
-Note that these meetings are meant to guarantee a minimum to the frequency of our interactions on the topics listed above, not a maximum. I am always happy to discuss aspects of your progress.
-
-After the meeting, please email to me a brief summary of what we discussed. I will write back and confirm or amend your understanding as needed. This way, we can be sure to stay on the same page.
 
 ### Preparing your application
 Below is a list of the elements of your application that it will be useful for me to know about. Adhering to the deadlines below will allow me to write the strongest possible letter for you and to give you informed and timely advice on other aspects of your application. Ultimately, of course, it is your application, and (with the exception of deadlines for recommendation letters) you are free to ignore these suggestions.
