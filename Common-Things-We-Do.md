@@ -103,4 +103,4 @@ reg Y busy_X did_X `busy_controls' `did_controls', absorb(`busy_fes `did_fes') c
 test busy_X = did_X
 ```
 Note that in these data, all the control variables are non-missing in each dataset. If they weren't, then you would have to make sure that there are no missings causing issues.
-**NB:** You should always make sure you are implementing this correctly by confirming that the estimates of the effect of each coefficient in the stacked regression is the same as the ones in the non-stacked regressions.
+- **NB:** You should always make sure you are implementing this correctly by confirming that the estimates of the effect of each coefficient in the stacked regression is the same as the ones in the non-stacked regressions.
