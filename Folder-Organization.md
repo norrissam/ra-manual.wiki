@@ -2,12 +2,12 @@ We store project files on both the GitHub repo and a Dropbox folder. All code an
 
 ### GitHub repository
 The GitHub repo has two main folders: code and exhibits. 
-* /code contains master.do, and pathnames.do. master.do should run the entire project, including data cleaning, exhibit creation and compilation.
-* /code/cleaning contains all data prep code.
-* /code/analysis contains all code to construct tables and figures.
-* /code/ado contains project-specific ado files.
-* /exhibits contains a .tex file of the currently relevant exhibits, and the compiled pdf (do not save the extra latex files like .aux to Github).
-* /exhibits contains /tab, /fig, and /facts subfolders for tables, figures, and data-generated facts (e.g., statistics or coefficients). Each can contain subfolders by theme (e.g., placebo for placebo checks).
+* `/code` contains `master.do`, and `pathnames.do`. `master.do` should run the entire project, including data cleaning, exhibit creation and compilation.
+* `/code/cleaning` contains all data prep code.
+* `/code/analysis` contains all code to construct tables and figures.
+* `/code/ado` contains project-specific ado files.
+* `/exhibits` contains a .tex file of the currently relevant exhibits, and the compiled pdf (do not save the extra latex files like .aux to Github).
+* `/exhibits` contains `/tab`, `/fig`, and `/facts` subfolders for tables, figures, and data-generated facts (e.g., statistics or coefficients). Each can contain subfolders by theme (e.g., placebo for placebo checks).
 
 Each project will have a Github wiki to record major decisions (information to be referenced in the paper) and minor decisions (unlikely to be referenced in the paper). For any references to material outside this project that may eventually be useful for the paper, we will also include them here.
 
