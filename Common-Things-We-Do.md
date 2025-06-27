@@ -27,7 +27,7 @@ Note that this approach accommodates multiple state name keys in the concord_fip
 #### Future/past events
 - We often want to know the frequency of a past or future event (example: prior / future arrests) as of a given time.  
 - This requires joining the "focal" data on an id (this could be an individual, city, etc.) to the relevant dataset of events, creating a dataset with *all* the combinations of the "past or future event" and the "focal event" for a given person. 
-- Use isid to ensure that the focal data is unique at the right level. 
+- Use isid to ensure that the focal data is unique at the right level, and improve readability.
 - Then, keep the relevant set of events (eg. only events before or after the focal date). Sometimes, you want to measure events occuring within or outside a window (eg, arrests after 30 days of release, or convictions within the past 5 years).
 ```
 // load arrests 
