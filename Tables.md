@@ -14,8 +14,8 @@ Stars should indicate 10, 5, and 1% significance. The level of clustering should
 
 #### Common statistics we add
 * **p-values** are usually reported with up to 3 decimal points. The "p" should be italicized.
-* **F-stat**: for IV regressions, we want to report the F-stat on the first stage. We usually report up to 2 decimal points.
-* **J-test**: We also report the X^2 statistic from the J-test of overidentification and the corresponding p-value: 
+* **F-stat**: for IV regressions, we want to report the F-stat on the first stage. We usually report up to 2 decimal points. The F is not italicized.
+* **J-test**: We also report the chi squared statistic from the J-test of overidentification (italicize the J) and the corresponding p-value: 
 ```
 ivreghdfe y (x = z), absorb(fe) cluster(id)
 estadd scalar fstat = `e(F)'
