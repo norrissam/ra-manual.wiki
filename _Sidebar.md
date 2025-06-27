@@ -6,7 +6,7 @@
 * [Coding Principles](https://github.com/norrissam/ra-manual/wiki/Coding-Principles)
 * [Common Things We Do](https://github.com/norrissam/ra-manual/wiki/Common-Things-We-Do)
 * [Stata Style Guide](https://github.com/norrissam/ra-manual/wiki/Stata-Style-Guide)
-* Style Guide
+* [Exhibits](https://github.com/norrissam/ra-manual/wiki/Exhibits)
    - [Tables](https://github.com/norrissam/ra-manual/wiki/Tables)
    - [Figures](https://github.com/norrissam/ra-manual/wiki/Figures)
 * [Production Tasks](https://github.com/norrissam/ra-manual/wiki/Production-Tasks)

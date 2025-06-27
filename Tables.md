@@ -1,13 +1,49 @@
-Tables and figures should follow the parental incarceration [paper](https://82ca6d6a-a-62cb3a1a-s-sites.googlegroups.com/site/samnorrisecon/parental_incar.pdf?attachauth=ANoY7cqLWML4tujllGdwOnsaoSHE7cmXkDWS8UfnkUsaB7bPWTAj6kE6M2PPh-cG5mhGlSezmXKwzSWoOxmoI38l2Ro1kFR1evIKN4o562ppQvnKGIqPBaJScKPQ9FFJdFvVZG506WTqy_yTjarKb2qeqIhZMOxt1tARaj7HOOBVY2EbJMhIIFCzrIrSPUazGHYZ9YAWZeA26OewpVfhULxO-hgoUhiS4g%3D%3D&attredirects=0). Some of the key points:
-
-### Capitalization
-
+#### Capitalization
 Variables, titles and panel headers should capitalize only the first word, not each word. For example, "The effect of parental incarceration on child crime," not "The Effect of Parental Incarceration on Child Crime."
 
-### Fixed Effects
-
+#### Observations 
+Observations should be reported with commas at the bottom of the table and labelled "Observations" not "N".
+```
+esttab, ... stats(N, fmt(%9.0fc) labels("Observations"))
+```
+#### Fixed Effects
 Fixed effects should be indicated with Yes and No.
 
-### Significance
+#### Significance
+Stars should indicate 10, 5, and 1% significance. The level of clustering should be indicated in the table notes.
 
-Stars should indicate 10, 5, and 1% significance. The level of clustering should be indicated in the tables notes.
+#### Common statistics we add
+* P-values
+* F-stat
+* J-test
+
+#### Table notes 
+Table notes are added in the draft. We use `threeparttable` in tex to do this. 
+
+#### Multipanel tables
+Some tables require more formatting than `esttab` allows for. For multipanel tables, we rely on the suite of `MultiPartTab` ado files. For each program, here is an example of the tex output produced: 
+* `MultiPartTabStart` allows you to specify column names and supercolumn headers + lines (\cmidrule) to group similar outcomes.
+```
+\begin{tabular}{l*{6}{c}} \toprule
+ &\multicolumn{2}{c}{Call responses}  &\multicolumn{3}{c}{Call outcomes} \\\
+ cmidrule(lr){2-3}\cmidrule(lr){4-6}
+ &\multicolumn{1}{c}{Police}  &\multicolumn{1}{c}{Fire}  &\multicolumn{1}{c}{Arrest}  &\multicolumn{1}{c}{Involuntary hold} &\multicolumn{1}{c}{Warrant} \\
+ &\multicolumn{1}{c}{(1)}  &\multicolumn{1}{c}{(2)}  &\multicolumn{1}{c}{(3)}  &\multicolumn{1}{c}{(4)}  &\multicolumn{1}{c}{(5)} \\
+\midrule
+```
+* For each panel, use `MultiPartTabPanelStart` to name panel headers. 
+Panel headers should be named alphabetically and labelled.
+(eg. "Panel A: OLS estimates" "Panel B: IV estimates")
+```
+\multicolumn{6}{c}{\emph{Panel B: IV estimates of effect of police response}} \\
+```
+* Use `MultiPartTabPanelEnd` to output results as a fragment (`esttab` output without the header and footer), and choose which statistics (dependent mean, F-stat, etc.) to report in the panel
+```
+Police    &  -0.378\sym{***}&   0.055    &  -0.232\sym{***}&  -0.151\sym{***}&  -0.050\sym{***}&   0.025    \\
+   &  (0.083)    &  (0.081)    &  (0.061)    &  (0.023)    &  (0.013)    &  (0.025)    \\
+\addlinespace
+Dependent mean & 0.945 & 0.945 & 0.309 & 0.171 & 0.054 \\
+```
+* MultiPartTabEnd closes the table.
+  
+
