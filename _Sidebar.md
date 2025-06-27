@@ -1,6 +1,5 @@
 * [Meetings](https://github.com/norrissam/ra-manual/wiki/Meetings)
 * [Software Setup](https://github.com/norrissam/ra-manual/wiki/Software-setup)
-* [GitHub Issues](https://github.com/norrissam/ra-manual/wiki/GitHub-Issues)
 * [GitHub Workflow](https://github.com/norrissam/ra-manual/wiki/GitHub-Workflow)
 * [Folder Organization](https://github.com/norrissam/ra-manual/wiki/Folder-Organization)
 * [Coding Principles](https://github.com/norrissam/ra-manual/wiki/Coding-Principles)
