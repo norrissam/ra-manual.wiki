@@ -26,6 +26,16 @@ When possible, data analysis will be done in [Stata](http://www.stata.com/). A u
 - [A Little Bit of Stata Programming Goes a Long Way](http://www.stata.com/meeting/11uk/baum.pdf)
 - An Introduction to Modern Econometrics Using Stata, hard copy
 
+#### Julia
+We use Julia to run certain regressions faster through Stata, the command themselves are run in Stata but require installing Julia.
+- You can download Julia using your computer's terminal as per this link. [Installing Julia] (https://julialang.org/install/)
+- You then need to integrate Julia into Stata and download the relevant regression commands using the following code:
+
+```
+ssc install Julia
+ssc install reghdfejl
+```
+
 #### Python
 Python is a flexible programming language with many uses. We use it principally for structural models.
 - [Install Python 2](https://www.python.org/downloads/).
