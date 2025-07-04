@@ -28,11 +28,11 @@ When possible, data analysis will be done in [Stata](http://www.stata.com/). A u
 
 #### Julia
 We use Julia to run certain regressions faster through Stata, the command themselves are run in Stata but require installing Julia.
-- You can download Julia using your computer's terminal as per this link. [Installing Julia] (https://julialang.org/install/)
+- You can download Julia using your computer's terminal as per this link. [Installing Julia](https://julialang.org/install/)
 - You then need to integrate Julia into Stata and download the relevant regression commands using the following code:
 
 ```
-ssc install Julia
+ssc install julia
 ssc install reghdfejl
 ```
 
